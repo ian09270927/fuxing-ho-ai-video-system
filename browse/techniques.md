@@ -33,6 +33,21 @@
 - 權利　依公開技術文件整理本例。軟體及素材的使用條件另查原作者。
 - 紀錄　已核對官方文件，尚未以本片試作。
 
+## 比較兩組靜音門檻，標出口播候選剪點
+
+已試作 ｜ FFmpeg silencedetect ｜ 2026-12-16 ｜ [FFmpeg 文件與福星何大師工作區試測](https://ffmpeg.org/ffmpeg-filters.html#silencedetect) · [資料卡](../collection/speech-pause-compare.json)
+
+在剪掉停頓之前，先判斷背景噪音或安靜尾音會不會讓機器誤判。
+
+1. 選擇一段有講話和換氣的原音。先用 8 秒測試，來源命名為 input.mp4。
+2. 執行 ffmpeg -hide_banner -nostdin -ss 8 -t 8 -i input.mp4 -vn -af silencedetect=noise=-38dB:d=0.20 -f null -，只讀取偵測紀錄。
+3. 把 -38dB 改成 -32dB，再跑一次。記下 silence_start、silence_end 和持續秒數。
+4. 將相對秒數加回起點 8 秒以定位原片。對照兩次差異，回聽每段前後各半秒，再決定保留或縮短。
+
+- 驗收　候選區若包含尾音、呼吸、現場回應或教學停頓，先保留。連續兩組都找不到停頓時，檢查背景音，不要整段自動刪除。
+- 權利　技術摘要與量測結果。使用自己的口播片段，無須提交原音。
+- 紀錄　FFmpeg 8.1.1 在原片第 8–16 秒試測。-38 dB 無候選，-32 dB 找到相對 1.211–2.004 秒，約 0.794 秒。只驗證偵測，人工聽校 not_run，未執行剪除。
+
 ## 用講話音量帶動配樂降低
 
 候選 ｜ FFmpeg ｜ 2026-12-16 ｜ [FFmpeg](https://ffmpeg.org/ffmpeg-filters.html#sidechaincompress) · [資料卡](../collection/voice-ducking.json)
