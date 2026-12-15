@@ -1,0 +1,19 @@
+{
+  "id": "remotion-overlap",
+  "title": "算準轉場後的字幕進場格",
+  "category": "剪接",
+  "tool": "Remotion",
+  "author": "Remotion",
+  "url": "https://www.remotion.dev/docs/transitions/transitionseries",
+  "checked": "2026-12-16",
+  "rights": "依公開技術文件整理本例。軟體及素材的使用條件另查原作者。",
+  "use": "兩段相鄰畫面要重疊淡化，第二句字幕仍須對音。",
+  "steps": [
+    "建立兩段各 90 格的畫面，採用 30 fps。",
+    "加入 15 格的重疊轉場。第二段從第 75 格進場，總長為 165 格，以 0 起算。",
+    "把第二句字幕對到實際發聲影格，避免把轉場時間扣兩次。"
+  ],
+  "qa": "輸出 5.5 秒，逐格比對第 74、75、89、90 格和最後一格，另聽完交接處。",
+  "status": "候選",
+  "evidence": "已核對官方文件，尚未以本片試作。"
+}

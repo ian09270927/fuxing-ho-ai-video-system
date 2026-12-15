@@ -1,0 +1,572 @@
+[
+  {
+    "id": "preset-001",
+    "title": "乾淨創作者質感",
+    "category": "外掛",
+    "note": "依名稱在 Editkin 查找，先測試新片的畫幅與節奏。"
+  },
+  {
+    "id": "preset-002",
+    "title": "右上畫中畫",
+    "category": "外掛",
+    "note": "依名稱在 Editkin 查找，先測試新片的畫幅與節奏。"
+  },
+  {
+    "id": "preset-003",
+    "title": "重點瞬間強化",
+    "category": "外掛",
+    "note": "依名稱在 Editkin 查找，先測試新片的畫幅與節奏。"
+  },
+  {
+    "id": "preset-004",
+    "title": "節拍粒子 VFX",
+    "category": "外掛",
+    "note": "依名稱在 Editkin 查找，先測試新片的畫幅與節奏。"
+  },
+  {
+    "id": "preset-005",
+    "title": "雙層粒子爆發",
+    "category": "外掛",
+    "note": "依名稱在 Editkin 查找，先測試新片的畫幅與節奏。"
+  },
+  {
+    "id": "preset-006",
+    "title": "乾淨強化",
+    "category": "外掛",
+    "note": "依名稱在 Editkin 查找，先測試新片的畫幅與節奏。"
+  },
+  {
+    "id": "preset-007",
+    "title": "暖調電影感",
+    "category": "外掛",
+    "note": "依名稱在 Editkin 查找，先測試新片的畫幅與節奏。"
+  },
+  {
+    "id": "preset-008",
+    "title": "黑白編輯感",
+    "category": "外掛",
+    "note": "依名稱在 Editkin 查找，先測試新片的畫幅與節奏。"
+  },
+  {
+    "id": "preset-009",
+    "title": "平衡型創作者工作流",
+    "category": "外掛",
+    "note": "依名稱在 Editkin 查找，先測試新片的畫幅與節奏。"
+  },
+  {
+    "id": "preset-010",
+    "title": "柔和膚色電影曲線",
+    "category": "外掛",
+    "note": "依名稱在 Editkin 查找，先測試新片的畫幅與節奏。"
+  },
+  {
+    "id": "preset-011",
+    "title": "乾淨自然（基本色調）",
+    "category": "色調",
+    "note": "依名稱在 Editkin 查找，先測試新片的畫幅與節奏。"
+  },
+  {
+    "id": "preset-012",
+    "title": "舊版・電影暖柔（基本色調＋整張偏色）",
+    "category": "色調",
+    "note": "依名稱在 Editkin 查找，先測試新片的畫幅與節奏。"
+  },
+  {
+    "id": "preset-013",
+    "title": "明亮 Vlog（基本色調）",
+    "category": "色調",
+    "note": "依名稱在 Editkin 查找，先測試新片的畫幅與節奏。"
+  },
+  {
+    "id": "preset-014",
+    "title": "舊版・Podcast 膚色中性（基本色調＋整張偏色）",
+    "category": "色調",
+    "note": "依名稱在 Editkin 查找，先測試新片的畫幅與節奏。"
+  },
+  {
+    "id": "preset-015",
+    "title": "舊版・旅行明亮通透（基本色調＋整張偏色）",
+    "category": "色調",
+    "note": "依名稱在 Editkin 查找，先測試新片的畫幅與節奏。"
+  },
+  {
+    "id": "preset-016",
+    "title": "舊版・美食暖香（基本色調＋整張偏色）",
+    "category": "色調",
+    "note": "依名稱在 Editkin 查找，先測試新片的畫幅與節奏。"
+  },
+  {
+    "id": "preset-017",
+    "title": "玩具競技清亮（基本色調）",
+    "category": "色調",
+    "note": "依名稱在 Editkin 查找，先測試新片的畫幅與節奏。"
+  },
+  {
+    "id": "preset-018",
+    "title": "舊版・戰鬥競技場（基本色調＋整張偏色）",
+    "category": "色調",
+    "note": "依名稱在 Editkin 查找，先測試新片的畫幅與節奏。"
+  },
+  {
+    "id": "preset-019",
+    "title": "舊版・AI 鈷藍清晰（基本色調＋整張偏色）",
+    "category": "色調",
+    "note": "依名稱在 Editkin 查找，先測試新片的畫幅與節奏。"
+  },
+  {
+    "id": "preset-020",
+    "title": "舊版・夜景霓虹受控（基本色調＋整張偏色）",
+    "category": "色調",
+    "note": "依名稱在 Editkin 查找，先測試新片的畫幅與節奏。"
+  },
+  {
+    "id": "preset-021",
+    "title": "柔和底片顆粒",
+    "category": "效果",
+    "note": "依名稱在 Editkin 查找，先測試新片的畫幅與節奏。"
+  },
+  {
+    "id": "preset-022",
+    "title": "精緻類比印刷",
+    "category": "效果",
+    "note": "依名稱在 Editkin 查找，先測試新片的畫幅與節奏。"
+  },
+  {
+    "id": "preset-023",
+    "title": "黑白網點",
+    "category": "效果",
+    "note": "依名稱在 Editkin 查找，先測試新片的畫幅與節奏。"
+  },
+  {
+    "id": "preset-024",
+    "title": "影印機脈衝",
+    "category": "效果",
+    "note": "依名稱在 Editkin 查找，先測試新片的畫幅與節奏。"
+  },
+  {
+    "id": "preset-025",
+    "title": "高調柔光",
+    "category": "效果",
+    "note": "依名稱在 Editkin 查找，先測試新片的畫幅與節奏。"
+  },
+  {
+    "id": "preset-026",
+    "title": "掃描聚焦",
+    "category": "效果",
+    "note": "依名稱在 Editkin 查找，先測試新片的畫幅與節奏。"
+  },
+  {
+    "id": "preset-027",
+    "title": "透明度淡入／淡出 · 預設 0.45 秒",
+    "category": "轉場",
+    "note": "依名稱在 Editkin 查找，先測試新片的畫幅與節奏。"
+  },
+  {
+    "id": "preset-028",
+    "title": "8% 縮放入／出場 · 預設 0.28 秒",
+    "category": "轉場",
+    "note": "依名稱在 Editkin 查找，先測試新片的畫幅與節奏。"
+  },
+  {
+    "id": "preset-029",
+    "title": "水平滑移入／出場 · 預設 0.22 秒",
+    "category": "轉場",
+    "note": "依名稱在 Editkin 查找，先測試新片的畫幅與節奏。"
+  },
+  {
+    "id": "preset-030",
+    "title": "亮度閃白入／出場 · 預設 0.18 秒",
+    "category": "轉場",
+    "note": "依名稱在 Editkin 查找，先測試新片的畫幅與節奏。"
+  },
+  {
+    "id": "preset-031",
+    "title": "8% 縮放入／出場 · 預設 0.42 秒",
+    "category": "轉場",
+    "note": "依名稱在 Editkin 查找，先測試新片的畫幅與節奏。"
+  },
+  {
+    "id": "preset-032",
+    "title": "水平滑移入／出場 · 預設 0.30 秒",
+    "category": "轉場",
+    "note": "依名稱在 Editkin 查找，先測試新片的畫幅與節奏。"
+  },
+  {
+    "id": "preset-033",
+    "title": "亮度閃白入／出場 · 預設 0.18 秒",
+    "category": "轉場",
+    "note": "依名稱在 Editkin 查找，先測試新片的畫幅與節奏。"
+  },
+  {
+    "id": "preset-034",
+    "title": "水平滑移入／出場 · 預設 0.36 秒",
+    "category": "轉場",
+    "note": "依名稱在 Editkin 查找，先測試新片的畫幅與節奏。"
+  },
+  {
+    "id": "preset-035",
+    "title": "透明度淡入／淡出 · 預設 0.28 秒",
+    "category": "轉場",
+    "note": "依名稱在 Editkin 查找，先測試新片的畫幅與節奏。"
+  },
+  {
+    "id": "preset-036",
+    "title": "水平滑移入／出場 · 預設 0.48 秒",
+    "category": "轉場",
+    "note": "依名稱在 Editkin 查找，先測試新片的畫幅與節奏。"
+  },
+  {
+    "id": "preset-037",
+    "title": "透明度淡入／淡出 · 預設 0.40 秒",
+    "category": "轉場",
+    "note": "依名稱在 Editkin 查找，先測試新片的畫幅與節奏。"
+  },
+  {
+    "id": "preset-038",
+    "title": "亮度閃白入／出場 · 預設 0.44 秒",
+    "category": "轉場",
+    "note": "依名稱在 Editkin 查找，先測試新片的畫幅與節奏。"
+  },
+  {
+    "id": "preset-039",
+    "title": "8% 縮放入／出場 · 預設 0.50 秒",
+    "category": "轉場",
+    "note": "依名稱在 Editkin 查找，先測試新片的畫幅與節奏。"
+  },
+  {
+    "id": "preset-040",
+    "title": "水平滑移入／出場 · 預設 0.46 秒",
+    "category": "轉場",
+    "note": "依名稱在 Editkin 查找，先測試新片的畫幅與節奏。"
+  },
+  {
+    "id": "preset-041",
+    "title": "8% 縮放入／出場 · 預設 0.34 秒",
+    "category": "轉場",
+    "note": "依名稱在 Editkin 查找，先測試新片的畫幅與節奏。"
+  },
+  {
+    "id": "preset-042",
+    "title": "透明度淡入／淡出 · 預設 0.16 秒",
+    "category": "轉場",
+    "note": "依名稱在 Editkin 查找，先測試新片的畫幅與節奏。"
+  },
+  {
+    "id": "preset-043",
+    "title": "乾淨字幕",
+    "category": "文字",
+    "note": "依名稱在 Editkin 查找，先測試新片的畫幅與節奏。"
+  },
+  {
+    "id": "preset-044",
+    "title": "巨型白字",
+    "category": "文字",
+    "note": "依名稱在 Editkin 查找，先測試新片的畫幅與節奏。"
+  },
+  {
+    "id": "preset-045",
+    "title": "鈷藍系統字",
+    "category": "文字",
+    "note": "依名稱在 Editkin 查找，先測試新片的畫幅與節奏。"
+  },
+  {
+    "id": "preset-046",
+    "title": "亮粉票券字",
+    "category": "文字",
+    "note": "依名稱在 Editkin 查找，先測試新片的畫幅與節奏。"
+  },
+  {
+    "id": "preset-047",
+    "title": "黑綠訊號字",
+    "category": "文字",
+    "note": "依名稱在 Editkin 查找，先測試新片的畫幅與節奏。"
+  },
+  {
+    "id": "preset-048",
+    "title": "雜誌襯線字",
+    "category": "文字",
+    "note": "依名稱在 Editkin 查找，先測試新片的畫幅與節奏。"
+  },
+  {
+    "id": "preset-049",
+    "title": "警示衝擊",
+    "category": "文字",
+    "note": "依名稱在 Editkin 查找，先測試新片的畫幅與節奏。"
+  },
+  {
+    "id": "preset-050",
+    "title": "壓縮警報",
+    "category": "文字",
+    "note": "依名稱在 Editkin 查找，先測試新片的畫幅與節奏。"
+  },
+  {
+    "id": "preset-051",
+    "title": "稜鏡主標",
+    "category": "文字",
+    "note": "依名稱在 Editkin 查找，先測試新片的畫幅與節奏。"
+  },
+  {
+    "id": "preset-052",
+    "title": "虹彩耳語",
+    "category": "文字",
+    "note": "依名稱在 Editkin 查找，先測試新片的畫幅與節奏。"
+  },
+  {
+    "id": "preset-053",
+    "title": "系統標題",
+    "category": "文字",
+    "note": "依名稱在 Editkin 查找，先測試新片的畫幅與節奏。"
+  },
+  {
+    "id": "preset-054",
+    "title": "訊號數字",
+    "category": "文字",
+    "note": "依名稱在 Editkin 查找，先測試新片的畫幅與節奏。"
+  },
+  {
+    "id": "preset-055",
+    "title": "訊號字幕",
+    "category": "文字",
+    "note": "依名稱在 Editkin 查找，先測試新片的畫幅與節奏。"
+  },
+  {
+    "id": "preset-056",
+    "title": "筆記螢光筆",
+    "category": "文字",
+    "note": "依名稱在 Editkin 查找，先測試新片的畫幅與節奏。"
+  },
+  {
+    "id": "preset-057",
+    "title": "頁邊筆記",
+    "category": "文字",
+    "note": "依名稱在 Editkin 查找，先測試新片的畫幅與節奏。"
+  },
+  {
+    "id": "preset-058",
+    "title": "編輯大襯線",
+    "category": "文字",
+    "note": "依名稱在 Editkin 查找，先測試新片的畫幅與節奏。"
+  },
+  {
+    "id": "preset-059",
+    "title": "編輯眉題",
+    "category": "文字",
+    "note": "依名稱在 Editkin 查找，先測試新片的畫幅與節奏。"
+  },
+  {
+    "id": "preset-060",
+    "title": "超現實泡泡字",
+    "category": "文字",
+    "note": "依名稱在 Editkin 查找，先測試新片的畫幅與節奏。"
+  },
+  {
+    "id": "preset-061",
+    "title": "剪紙跳字",
+    "category": "文字",
+    "note": "依名稱在 Editkin 查找，先測試新片的畫幅與節奏。"
+  },
+  {
+    "id": "preset-062",
+    "title": "證據章",
+    "category": "文字",
+    "note": "依名稱在 Editkin 查找，先測試新片的畫幅與節奏。"
+  },
+  {
+    "id": "preset-063",
+    "title": "乾淨紀錄",
+    "category": "文字",
+    "note": "依名稱在 Editkin 查找，先測試新片的畫幅與節奏。"
+  },
+  {
+    "id": "preset-064",
+    "title": "終端機單字",
+    "category": "文字",
+    "note": "依名稱在 Editkin 查找，先測試新片的畫幅與節奏。"
+  },
+  {
+    "id": "preset-065",
+    "title": "章節索引",
+    "category": "文字",
+    "note": "依名稱在 Editkin 查找，先測試新片的畫幅與節奏。"
+  },
+  {
+    "id": "preset-066",
+    "title": "價格下墜",
+    "category": "文字",
+    "note": "依名稱在 Editkin 查找，先測試新片的畫幅與節奏。"
+  },
+  {
+    "id": "preset-067",
+    "title": "真人引言",
+    "category": "文字",
+    "note": "依名稱在 Editkin 查找，先測試新片的畫幅與節奏。"
+  },
+  {
+    "id": "preset-068",
+    "title": "地點明信片",
+    "category": "文字",
+    "note": "依名稱在 Editkin 查找，先測試新片的畫幅與節奏。"
+  },
+  {
+    "id": "preset-069",
+    "title": "功能膠囊",
+    "category": "文字",
+    "note": "依名稱在 Editkin 查找，先測試新片的畫幅與節奏。"
+  },
+  {
+    "id": "preset-070",
+    "title": "結果鎖定",
+    "category": "文字",
+    "note": "依名稱在 Editkin 查找，先測試新片的畫幅與節奏。"
+  },
+  {
+    "id": "preset-071",
+    "title": "VS 分割",
+    "category": "文字",
+    "note": "依名稱在 Editkin 查找，先測試新片的畫幅與節奏。"
+  },
+  {
+    "id": "preset-072",
+    "title": "柔和副標",
+    "category": "文字",
+    "note": "依名稱在 Editkin 查找，先測試新片的畫幅與節奏。"
+  },
+  {
+    "id": "preset-073",
+    "title": "鈷藍詩性",
+    "category": "模板",
+    "note": "依名稱在 Editkin 查找，先測試新片的畫幅與節奏。"
+  },
+  {
+    "id": "preset-074",
+    "title": "亮粉幾何",
+    "category": "模板",
+    "note": "依名稱在 Editkin 查找，先測試新片的畫幅與節奏。"
+  },
+  {
+    "id": "preset-075",
+    "title": "螢光綠能量",
+    "category": "模板",
+    "note": "依名稱在 Editkin 查找，先測試新片的畫幅與節奏。"
+  },
+  {
+    "id": "preset-076",
+    "title": "夜間訊號",
+    "category": "模板",
+    "note": "依名稱在 Editkin 查找，先測試新片的畫幅與節奏。"
+  },
+  {
+    "id": "preset-077",
+    "title": "青色實驗室",
+    "category": "模板",
+    "note": "依名稱在 Editkin 查找，先測試新片的畫幅與節奏。"
+  },
+  {
+    "id": "preset-078",
+    "title": "AI 粉筆網格",
+    "category": "模板",
+    "note": "依名稱在 Editkin 查找，先測試新片的畫幅與節奏。"
+  },
+  {
+    "id": "preset-079",
+    "title": "旅行日誌",
+    "category": "模板",
+    "note": "依名稱在 Editkin 查找，先測試新片的畫幅與節奏。"
+  },
+  {
+    "id": "preset-080",
+    "title": "美食跳色",
+    "category": "模板",
+    "note": "依名稱在 Editkin 查找，先測試新片的畫幅與節奏。"
+  },
+  {
+    "id": "preset-081",
+    "title": "美食編輯部",
+    "category": "模板",
+    "note": "依名稱在 Editkin 查找，先測試新片的畫幅與節奏。"
+  },
+  {
+    "id": "preset-082",
+    "title": "蒸氣美食",
+    "category": "模板",
+    "note": "依名稱在 Editkin 查找，先測試新片的畫幅與節奏。"
+  },
+  {
+    "id": "preset-083",
+    "title": "傳統料理",
+    "category": "模板",
+    "note": "依名稱在 Editkin 查找，先測試新片的畫幅與節奏。"
+  },
+  {
+    "id": "preset-084",
+    "title": "抹茶清新",
+    "category": "模板",
+    "note": "依名稱在 Editkin 查找，先測試新片的畫幅與節奏。"
+  },
+  {
+    "id": "preset-085",
+    "title": "筆刷衝擊",
+    "category": "模板",
+    "note": "依名稱在 Editkin 查找，先測試新片的畫幅與節奏。"
+  },
+  {
+    "id": "preset-086",
+    "title": "節慶方塊",
+    "category": "模板",
+    "note": "依名稱在 Editkin 查找，先測試新片的畫幅與節奏。"
+  },
+  {
+    "id": "preset-087",
+    "title": "電光實驗室",
+    "category": "模板",
+    "note": "依名稱在 Editkin 查找，先測試新片的畫幅與節奏。"
+  },
+  {
+    "id": "preset-088",
+    "title": "虹彩未來",
+    "category": "模板",
+    "note": "依名稱在 Editkin 查找，先測試新片的畫幅與節奏。"
+  },
+  {
+    "id": "preset-089",
+    "title": "稜鏡變形",
+    "category": "模板",
+    "note": "依名稱在 Editkin 查找，先測試新片的畫幅與節奏。"
+  },
+  {
+    "id": "preset-090",
+    "title": "電影警示景深",
+    "category": "模板",
+    "note": "依名稱在 Editkin 查找，先測試新片的畫幅與節奏。"
+  },
+  {
+    "id": "preset-091",
+    "title": "觸感系統筆記",
+    "category": "模板",
+    "note": "依名稱在 Editkin 查找，先測試新片的畫幅與節奏。"
+  },
+  {
+    "id": "preset-092",
+    "title": "結構化訊號",
+    "category": "模板",
+    "note": "依名稱在 Editkin 查找，先測試新片的畫幅與節奏。"
+  },
+  {
+    "id": "preset-093",
+    "title": "虹彩物件舞台",
+    "category": "模板",
+    "note": "依名稱在 Editkin 查找，先測試新片的畫幅與節奏。"
+  },
+  {
+    "id": "preset-094",
+    "title": "地方編輯留白",
+    "category": "模板",
+    "note": "依名稱在 Editkin 查找，先測試新片的畫幅與節奏。"
+  },
+  {
+    "id": "preset-095",
+    "title": "超現實訊號遊戲",
+    "category": "模板",
+    "note": "依名稱在 Editkin 查找，先測試新片的畫幅與節奏。"
+  }
+]

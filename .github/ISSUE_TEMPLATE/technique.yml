@@ -1,0 +1,36 @@
+name: 收藏剪輯技巧或特效
+description: 提交自己整理的做法、原始來源與試作條件，供維護者審查。
+title: "[候選] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        先查 [現有技巧](https://github.com/ian09270927/fuxing-ho-ai-video-system/blob/main/browse/techniques.md) 及未結提案。請勿附私人素材、個資或憑證。
+  - type: input
+    id: source
+    attributes:
+      label: 原作者與公開來源
+      placeholder: 原作者及完整 HTTPS 網址，影片請補時間
+    validations:
+      required: true
+  - type: textarea
+    id: delta
+    attributes:
+      label: 與現有技巧的差異
+      description: 列出查過的關鍵字、相似編號與這次能改善什麼。
+    validations:
+      required: true
+  - type: textarea
+    id: card
+    attributes:
+      label: 技巧卡 JSON 或繁中步驟
+      description: 寫明工具、情境、3 到 7 步操作、驗收、授權與實測狀態。
+    validations:
+      required: true
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: 公開內容確認
+      options:
+        - label: 已核對來源，沒有附上未授權的原始素材、私人資訊或登入資料
+          required: true

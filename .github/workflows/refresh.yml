@@ -1,0 +1,45 @@
+name: 每週工具追蹤與目錄更新
+on:
+  schedule:
+    - cron: '17 1 * * 1'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'collection/**'
+      - 'catalog/**'
+      - 'prompts/**'
+      - 'scripts/**'
+      - '.github/workflows/refresh.yml'
+permissions:
+  contents: write
+concurrency:
+  group: update-video-catalog
+  cancel-in-progress: false
+jobs:
+  refresh:
+    if: github.repository == 'ian09270927/fuxing-ho-ai-video-system'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: main
+      - name: 檢查資料與建立可搜尋目錄
+        run: |
+          python3 -m unittest discover -s tests
+          python3 scripts/build.py
+      - name: 讀取官方發版紀錄
+        if: github.event_name != 'push' || hashFiles('WATCH.md') == ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/watch.py
+      - name: 僅在索引有變動時提交
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- WATCH.md browse index.html
+          if ! git diff --cached --quiet; then
+            git commit -m "更新剪輯目錄與工具發版索引"
+            git push origin HEAD:main
+          fi

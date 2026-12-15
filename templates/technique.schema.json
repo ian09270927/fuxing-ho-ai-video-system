@@ -1,0 +1,96 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "福星何大師剪輯技巧卡",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "title",
+    "category",
+    "tool",
+    "author",
+    "url",
+    "checked",
+    "rights",
+    "use",
+    "steps",
+    "qa",
+    "status",
+    "evidence"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9-]{3,62}$"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 65
+    },
+    "category": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 400
+    },
+    "tool": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 400
+    },
+    "author": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 400
+    },
+    "url": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 400,
+      "format": "uri",
+      "pattern": "^https://"
+    },
+    "checked": {
+      "type": "string",
+      "format": "date"
+    },
+    "rights": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 400
+    },
+    "use": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 400
+    },
+    "steps": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 400
+      },
+      "minItems": 3,
+      "maxItems": 7
+    },
+    "qa": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 400
+    },
+    "status": {
+      "enum": [
+        "候選",
+        "已試作",
+        "已採用",
+        "停用"
+      ]
+    },
+    "evidence": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 400
+    }
+  }
+}

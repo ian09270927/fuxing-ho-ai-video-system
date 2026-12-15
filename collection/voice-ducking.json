@@ -1,0 +1,19 @@
+{
+  "id": "voice-ducking",
+  "title": "用講話音量帶動配樂降低",
+  "category": "混音",
+  "tool": "FFmpeg",
+  "author": "FFmpeg",
+  "url": "https://ffmpeg.org/ffmpeg-filters.html#sidechaincompress",
+  "checked": "2026-12-16",
+  "rights": "依公開技術文件整理本例。軟體及素材的使用條件另查原作者。",
+  "use": "希望保留講師自然語氣，並讓空白處的音樂柔和回升。",
+  "steps": [
+    "取已授權的 8 秒人聲與背景音樂，在說話前後各留一段空白。",
+    "把人聲分成控制與直出兩路，音樂作為 sidechaincompress 第一輸入，控制路作第二輸入。",
+    "把壓低後的音樂與直出人聲混合，比較不同回復時間，保留未壓縮對照。"
+  ],
+  "qa": "耳機和手機各聽一次，檢查首字、句尾、抽吸感、響度與削波。",
+  "status": "候選",
+  "evidence": "已核對官方文件，尚未以本片試作。"
+}

@@ -1,0 +1,452 @@
+[
+  {
+    "id": "card-001",
+    "title": "冒險",
+    "category": "主題字效",
+    "note": "款式代碼 adventure，使用本機改字工具。"
+  },
+  {
+    "id": "card-002",
+    "title": "純色",
+    "category": "主題字效",
+    "note": "款式代碼 solid，使用本機改字工具。"
+  },
+  {
+    "id": "card-003",
+    "title": "像素街機",
+    "category": "主題字效",
+    "note": "款式代碼 pixel-arcade，使用本機改字工具。"
+  },
+  {
+    "id": "card-004",
+    "title": "像素描邊",
+    "category": "主題字效",
+    "note": "款式代碼 pixel-outline，使用本機改字工具。"
+  },
+  {
+    "id": "card-005",
+    "title": "邪氣",
+    "category": "主題字效",
+    "note": "款式代碼 evil-aura，使用本機改字工具。"
+  },
+  {
+    "id": "card-006",
+    "title": "詭異",
+    "category": "主題字效",
+    "note": "款式代碼 uncanny，使用本機改字工具。"
+  },
+  {
+    "id": "card-007",
+    "title": "陰森",
+    "category": "主題字效",
+    "note": "款式代碼 gloom，使用本機改字工具。"
+  },
+  {
+    "id": "card-008",
+    "title": "光亮",
+    "category": "主題字效",
+    "note": "款式代碼 bright-gold，使用本機改字工具。"
+  },
+  {
+    "id": "card-009",
+    "title": "光芒",
+    "category": "主題字效",
+    "note": "款式代碼 sunshine，使用本機改字工具。"
+  },
+  {
+    "id": "card-010",
+    "title": "鎖鏈",
+    "category": "主題字效",
+    "note": "款式代碼 chain，使用本機改字工具。"
+  },
+  {
+    "id": "card-011",
+    "title": "急迫",
+    "category": "主題字效",
+    "note": "款式代碼 urgent，使用本機改字工具。"
+  },
+  {
+    "id": "card-012",
+    "title": "害怕",
+    "category": "主題字效",
+    "note": "款式代碼 fear，使用本機改字工具。"
+  },
+  {
+    "id": "card-013",
+    "title": "危險",
+    "category": "主題字效",
+    "note": "款式代碼 danger，使用本機改字工具。"
+  },
+  {
+    "id": "card-014",
+    "title": "險惡",
+    "category": "主題字效",
+    "note": "款式代碼 sinister，使用本機改字工具。"
+  },
+  {
+    "id": "card-015",
+    "title": "金屬",
+    "category": "主題字效",
+    "note": "款式代碼 metal-gold，使用本機改字工具。"
+  },
+  {
+    "id": "card-016",
+    "title": "玻璃",
+    "category": "主題字效",
+    "note": "款式代碼 glass，使用本機改字工具。"
+  },
+  {
+    "id": "card-017",
+    "title": "恐怖",
+    "category": "主題字效",
+    "note": "款式代碼 horror，使用本機改字工具。"
+  },
+  {
+    "id": "card-018",
+    "title": "攻略對戰",
+    "category": "主題字效",
+    "note": "款式代碼 battle，使用本機改字工具。"
+  },
+  {
+    "id": "card-019",
+    "title": "軟彈",
+    "category": "主題字效",
+    "note": "款式代碼 bouncy，使用本機改字工具。"
+  },
+  {
+    "id": "card-020",
+    "title": "雲糯",
+    "category": "主題字效",
+    "note": "款式代碼 cloud-mochi，使用本機改字工具。"
+  },
+  {
+    "id": "card-021",
+    "title": "熱血",
+    "category": "主題字效",
+    "note": "款式代碼 hot-blood，使用本機改字工具。"
+  },
+  {
+    "id": "card-022",
+    "title": "震撼",
+    "category": "主題字效",
+    "note": "款式代碼 impact，使用本機改字工具。"
+  },
+  {
+    "id": "card-023",
+    "title": "華美",
+    "category": "主題字效",
+    "note": "款式代碼 gorgeous，使用本機改字工具。"
+  },
+  {
+    "id": "card-024",
+    "title": "可愛",
+    "category": "主題字效",
+    "note": "款式代碼 cute，使用本機改字工具。"
+  },
+  {
+    "id": "card-025",
+    "title": "俏皮",
+    "category": "主題字效",
+    "note": "款式代碼 playful，使用本機改字工具。"
+  },
+  {
+    "id": "card-026",
+    "title": "紅金明體",
+    "category": "主題字效",
+    "note": "款式代碼 red-gold-serif，使用本機改字工具。"
+  },
+  {
+    "id": "card-027",
+    "title": "激燃",
+    "category": "主題字效",
+    "note": "款式代碼 burning，使用本機改字工具。"
+  },
+  {
+    "id": "card-028",
+    "title": "極品",
+    "category": "主題字效",
+    "note": "款式代碼 premium，使用本機改字工具。"
+  },
+  {
+    "id": "card-029",
+    "title": "啤酒",
+    "category": "主題字效",
+    "note": "款式代碼 beer，使用本機改字工具。"
+  },
+  {
+    "id": "card-030",
+    "title": "優雅",
+    "category": "主題字效",
+    "note": "款式代碼 elegant，使用本機改字工具。"
+  },
+  {
+    "id": "card-031",
+    "title": "紅色促銷大標",
+    "category": "主題字效",
+    "note": "款式代碼 promo-banner，使用本機改字工具。"
+  },
+  {
+    "id": "card-032",
+    "title": "紫框字幕",
+    "category": "主題字效",
+    "note": "款式代碼 purple-subtitle，使用本機改字工具。"
+  },
+  {
+    "id": "card-033",
+    "title": "藍框字幕",
+    "category": "主題字效",
+    "note": "款式代碼 blue-subtitle，使用本機改字工具。"
+  },
+  {
+    "id": "card-034",
+    "title": "幽魅",
+    "category": "主題字效",
+    "note": "款式代碼 ghost，使用本機改字工具。"
+  },
+  {
+    "id": "card-035",
+    "title": "凛美",
+    "category": "主題字效",
+    "note": "款式代碼 frost-beauty，使用本機改字工具。"
+  },
+  {
+    "id": "card-036",
+    "title": "發亮",
+    "category": "主題字效",
+    "note": "款式代碼 luminous，使用本機改字工具。"
+  },
+  {
+    "id": "card-037",
+    "title": "濃烈",
+    "category": "主題字效",
+    "note": "款式代碼 intense，使用本機改字工具。"
+  },
+  {
+    "id": "card-038",
+    "title": "貓字幕",
+    "category": "主題字效",
+    "note": "款式代碼 cat-subtitle，使用本機改字工具。"
+  },
+  {
+    "id": "card-039",
+    "title": "可愛貓字",
+    "category": "主題字效",
+    "note": "款式代碼 cute-cat，使用本機改字工具。"
+  },
+  {
+    "id": "card-040",
+    "title": "織美",
+    "category": "主題字效",
+    "note": "款式代碼 delicate，使用本機改字工具。"
+  },
+  {
+    "id": "card-041",
+    "title": "霧柔",
+    "category": "主題字效",
+    "note": "款式代碼 mist-soft，使用本機改字工具。"
+  },
+  {
+    "id": "card-042",
+    "title": "遊戲",
+    "category": "主題字效",
+    "note": "款式代碼 game，使用本機改字工具。"
+  },
+  {
+    "id": "card-043",
+    "title": "風格",
+    "category": "主題字效",
+    "note": "款式代碼 fresh，使用本機改字工具。"
+  },
+  {
+    "id": "card-044",
+    "title": "厚重",
+    "category": "主題字效",
+    "note": "款式代碼 heavy，使用本機改字工具。"
+  },
+  {
+    "id": "card-045",
+    "title": "電波",
+    "category": "主題字效",
+    "note": "款式代碼 electric，使用本機改字工具。"
+  },
+  {
+    "id": "card-046",
+    "title": "喫茶",
+    "category": "主題字效",
+    "note": "款式代碼 tea，使用本機改字工具。"
+  },
+  {
+    "id": "card-047",
+    "title": "黃字黑框小標",
+    "category": "主題字效",
+    "note": "款式代碼 yellow-label，使用本機改字工具。"
+  },
+  {
+    "id": "card-048",
+    "title": "綜藝・波點橘",
+    "category": "第二張：14 款綜藝字效",
+    "note": "款式代碼 tv-pop-dots，使用本機改字工具。"
+  },
+  {
+    "id": "card-049",
+    "title": "綜藝・金屬空心",
+    "category": "第二張：14 款綜藝字效",
+    "note": "款式代碼 tv-wire，使用本機改字工具。"
+  },
+  {
+    "id": "card-050",
+    "title": "綜藝・岩石銀",
+    "category": "第二張：14 款綜藝字效",
+    "note": "款式代碼 tv-stone，使用本機改字工具。"
+  },
+  {
+    "id": "card-051",
+    "title": "綜藝・桃紅空心",
+    "category": "第二張：14 款綜藝字效",
+    "note": "款式代碼 tv-magenta-wire，使用本機改字工具。"
+  },
+  {
+    "id": "card-052",
+    "title": "綜藝・水藍紋理",
+    "category": "第二張：14 款綜藝字效",
+    "note": "款式代碼 tv-ocean，使用本機改字工具。"
+  },
+  {
+    "id": "card-053",
+    "title": "綜藝・橙黃厚字",
+    "category": "第二張：14 款綜藝字效",
+    "note": "款式代碼 tv-orange，使用本機改字工具。"
+  },
+  {
+    "id": "card-054",
+    "title": "綜藝・黃藍撞色",
+    "category": "第二張：14 款綜藝字效",
+    "note": "款式代碼 tv-tropical，使用本機改字工具。"
+  },
+  {
+    "id": "card-055",
+    "title": "綜藝・粉橘藍厚字",
+    "category": "第二張：14 款綜藝字效",
+    "note": "款式代碼 tv-candy，使用本機改字工具。"
+  },
+  {
+    "id": "card-056",
+    "title": "綜藝・反光金",
+    "category": "第二張：14 款綜藝字效",
+    "note": "款式代碼 tv-gold，使用本機改字工具。"
+  },
+  {
+    "id": "card-057",
+    "title": "綜藝・螢光綠藍",
+    "category": "第二張：14 款綜藝字效",
+    "note": "款式代碼 tv-neon，使用本機改字工具。"
+  },
+  {
+    "id": "card-058",
+    "title": "綜藝・銀雕",
+    "category": "第二張：14 款綜藝字效",
+    "note": "款式代碼 tv-silver，使用本機改字工具。"
+  },
+  {
+    "id": "card-059",
+    "title": "綜藝・熔金反光",
+    "category": "第二張：14 款綜藝字效",
+    "note": "款式代碼 tv-fire-metal，使用本機改字工具。"
+  },
+  {
+    "id": "card-060",
+    "title": "綜藝・奶油金紫背",
+    "category": "第二張：14 款綜藝字效",
+    "note": "款式代碼 tv-peach-purple，使用本機改字工具。"
+  },
+  {
+    "id": "card-061",
+    "title": "綜藝・藍字粉背",
+    "category": "第二張：14 款綜藝字效",
+    "note": "款式代碼 tv-blue-pink，使用本機改字工具。"
+  },
+  {
+    "id": "card-062",
+    "title": "白字彩色光暈",
+    "category": "第三張：14 款基本字效，各 13 色",
+    "note": "款式代碼 grid-01，使用本機改字工具。"
+  },
+  {
+    "id": "card-063",
+    "title": "粉彩黑框白邊",
+    "category": "第三張：14 款基本字效，各 13 色",
+    "note": "款式代碼 grid-02，使用本機改字工具。"
+  },
+  {
+    "id": "card-064",
+    "title": "淡色粗白框",
+    "category": "第三張：14 款基本字效，各 13 色",
+    "note": "款式代碼 grid-03，使用本機改字工具。"
+  },
+  {
+    "id": "card-065",
+    "title": "白字柔色底光",
+    "category": "第三張：14 款基本字效，各 13 色",
+    "note": "款式代碼 grid-04，使用本機改字工具。"
+  },
+  {
+    "id": "card-066",
+    "title": "斜切雙色黑框",
+    "category": "第三張：14 款基本字效，各 13 色",
+    "note": "款式代碼 grid-05，使用本機改字工具。"
+  },
+  {
+    "id": "card-067",
+    "title": "白字漸層彩框",
+    "category": "第三張：14 款基本字效，各 13 色",
+    "note": "款式代碼 grid-06，使用本機改字工具。"
+  },
+  {
+    "id": "card-068",
+    "title": "彩色黑框柔影",
+    "category": "第三張：14 款基本字效，各 13 色",
+    "note": "款式代碼 grid-07，使用本機改字工具。"
+  },
+  {
+    "id": "card-069",
+    "title": "白字淡彩浮雕",
+    "category": "第三張：14 款基本字效，各 13 色",
+    "note": "款式代碼 grid-08，使用本機改字工具。"
+  },
+  {
+    "id": "card-070",
+    "title": "雙線彩色貼紙",
+    "category": "第三張：14 款基本字效，各 13 色",
+    "note": "款式代碼 grid-09，使用本機改字工具。"
+  },
+  {
+    "id": "card-071",
+    "title": "彩色厚白框",
+    "category": "第三張：14 款基本字效，各 13 色",
+    "note": "款式代碼 grid-10，使用本機改字工具。"
+  },
+  {
+    "id": "card-072",
+    "title": "斜面雙彩白邊",
+    "category": "第三張：14 款基本字效，各 13 色",
+    "note": "款式代碼 grid-11，使用本機改字工具。"
+  },
+  {
+    "id": "card-073",
+    "title": "白字彩色短陰影",
+    "category": "第三張：14 款基本字效，各 13 色",
+    "note": "款式代碼 grid-12，使用本機改字工具。"
+  },
+  {
+    "id": "card-074",
+    "title": "白字彩色厚底",
+    "category": "第三張：14 款基本字效，各 13 色",
+    "note": "款式代碼 grid-13，使用本機改字工具。"
+  },
+  {
+    "id": "card-075",
+    "title": "粉彩雙框陰影",
+    "category": "第三張：14 款基本字效，各 13 色",
+    "note": "款式代碼 grid-14，使用本機改字工具。"
+  }
+]

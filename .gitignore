@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.env*
+private/
+.local/
+*.mp4
+*.mov
+*.mp3
+*.wav
+*.zip
+node_modules/
+.DS_Store
+Thumbs.db
