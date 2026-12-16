@@ -32,6 +32,7 @@
 | 刪重講、上字幕、加配樂、調整直式畫面 | [口播與短影音](docs/workflows.md) |
 | 原聲講師窗、16:9 解說、Blender 與 Three.js | [動畫、產品與短劇](docs/production.md) |
 | 挑軟體、找技能、查公版工程 | [工具與原始專案](docs/tools.md) |
+| 找技能、學流程、看 Skill 總表 | [技能總表](docs/skills.md) |
 | 交付、退件修改、縮圖及 YouTube | [驗收與上架](docs/delivery.md) |
 | 請 Agent 找技巧、去重、送審 | [收藏說明與可貼上的指令](docs/agents.md) |
 | 準備一支片、記錄時碼與試剪結果 | [製片任務單](templates/brief.md) |
